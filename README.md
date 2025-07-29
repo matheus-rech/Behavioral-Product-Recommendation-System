@@ -1,4 +1,4 @@
-# 🛒 Behavioural Product Recommendation System
+# Behavioural Product Recommendation System
 
 Build a personalized, end-to-end product recommendation system using real user behavior from an online cosmetics store. From data cleaning and implicit ratings to real-time API deployment — this project simulates the backbone of modern recommendation engines.
 
@@ -91,18 +91,16 @@ Deployed a production-ready API using Flask:
 - Sampled one month (~300K rows) for modeling
 
 ---
+## 📄 License
 
-## 🧠 Challenges & Learnings
-
-- Installing `scikit-surprise` on Windows required `conda-forge` to avoid compiler errors
-- Learned how to build **pseudo-rating systems** from implicit actions
-- Gained deeper understanding of **ranking metrics** like Precision@K over accuracy
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-## 📌 Project Status
+## 📬 Contact
 
-✅ Complete  
-🔜 Future Improvements:
-- Add content-aware hybrid recommendation logic  
-- Add user authentication to API for secure delivery
+Naman Kumar
+
+📧 Email: namankr24@gmail.com
+
+🔗 GitHub: NamanKr24
