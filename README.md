@@ -1,4 +1,4 @@
-# Behavioural Product Recommendation System
+# Behavioral Product Recommendation System
 
 Build a personalized, end-to-end product recommendation system using real user behavior from an online cosmetics store. From data cleaning and implicit ratings to real-time API deployment — this project simulates the backbone of modern recommendation engines.
 
